@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Yogesh\\SEO\\Yogihosting\\new\\Repository Pattern\\RepositoryPattern\\MovieCrud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{014025E5-919C-E302-9BCC-901AE0792E3E}|MovieCrud\\MovieCrud.csproj|d:\\yogesh\\seo\\yogihosting\\new\\repository pattern\\repositorypattern\\moviecrud\\moviecrud\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{014025E5-919C-E302-9BCC-901AE0792E3E}|MovieCrud\\MovieCrud.csproj|solutionrelative:moviecrud\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{014025E5-919C-E302-9BCC-901AE0792E3E}|MovieCrud\\MovieCrud.csproj|d:\\yogesh\\seo\\yogihosting\\new\\repository pattern\\repositorypattern\\moviecrud\\moviecrud\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{014025E5-919C-E302-9BCC-901AE0792E3E}|MovieCrud\\MovieCrud.csproj|solutionrelative:moviecrud\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Yogesh\\SEO\\Yogihosting\\new\\Repository Pattern\\RepositoryPattern\\MovieCrud\\MovieCrud\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "MovieCrud\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\Yogesh\\SEO\\Yogihosting\\new\\Repository Pattern\\RepositoryPattern\\MovieCrud\\MovieCrud\\Pages\\Index.cshtml",
+              "RelativeToolTip": "MovieCrud\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T13:15:13.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Yogesh\\SEO\\Yogihosting\\new\\Repository Pattern\\RepositoryPattern\\MovieCrud\\MovieCrud\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MovieCrud\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Yogesh\\SEO\\Yogihosting\\new\\Repository Pattern\\RepositoryPattern\\MovieCrud\\MovieCrud\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MovieCrud\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-13T13:14:16.259Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
