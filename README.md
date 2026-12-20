@@ -1,4 +1,7 @@
 # ASP.NET Core Razor Pages : CRUD Operations with Repository Pattern and Entity Framework Core
+
+<img src="https://www.yogihosting.com/wp-content/uploads/2026/12/repository-pattern-aspnet-core.png" alt="CRUD Operations with Repository Pattern and Entity Framework Core" title="CRUD Operations with Repository Pattern and Entity Framework Core">
+
 In this tutorial we will perform code CRUD Operations with Repository Pattern and EF Core. The respository is Generic and it is much more powerful than non-generic one. **Repository is updated to .NET 10.0**
 
 Read the entire article here - https://www.yogihosting.com/aspnet-core-repository-pattern/
